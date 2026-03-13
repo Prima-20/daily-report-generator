@@ -68,11 +68,11 @@
           </div>
 
           <div class="empty-state" v-else-if="!loading">
-            <a-empty description="请在左侧选择日期并生成日报" />
+            <a-empty description="暂无日报" />
           </div>
 
           <div class="loading-state" v-if="loading">
-            <a-spin size="large" tip="系统正在深度思考，为您撰写日报..." />
+            <a-spin size="large" tip="库库加载中..." />
           </div>
         </div>
       </div>
@@ -406,11 +406,6 @@ const fallbackCopy = (text: string, manual: boolean) => {
   resize: none;
   border: 1px solid #d9d9d9;
   box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.02);
-}
-
-.custom-textarea:focus {
-  border-color: #40a9ff;
-  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
 }
 
 .empty-state,
