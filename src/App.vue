@@ -19,13 +19,13 @@
           </div>
           <div class="panel-body">
             <div class="control-group">
-              <p class="desc">📅 选择日期 (选择后自动刷新)：</p>
+              <p class="desc">📅 选择日期：</p>
               <a-date-picker v-model:value="selectedDate" size="large" valueFormat="YYYY-MM-DD" @change="onDateChange"
                 placeholder="请选择日期" class="full-width-picker" />
             </div>
 
-            <div class="control-group">
-              <p class="desc">🚀 快速汇总最近日报：</p>
+            <div>
+              <p class="desc">🚀 快速汇总：</p>
               <div class="quick-action-wrapper">
                 <a-button v-for="n in [2, 3, 4]" :key="n" @click="generateByDays(n)" size="large" class="quick-btn">
                   <span class="num">{{ n }}</span>
@@ -269,7 +269,7 @@ const fallbackCopy = (text: string, manual: boolean) => {
 }
 
 .panel-body {
-  padding: 24px;
+  padding: 24px 24px 0 24px;
 }
 
 .desc {
