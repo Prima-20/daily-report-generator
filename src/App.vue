@@ -132,7 +132,6 @@ const generateReport = async (days: number = 1) => {
 
     if (content) {
       copyToClipboard(content, false);
-      message.success(days > 1 ? `已为您生成并复制 ${days} 日汇总日报` : '日报已自动更新并复制');
     }
   } catch (error) {
     message.error('生成日报失败，请检查后端接口。');
